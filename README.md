@@ -1,20 +1,113 @@
-## About Me
+# 👋 Murad Nəcəfov
 
-Hi! I'm Murad, a Computer Engineering student at **Azerbaijan State Oil and Industry University (ASOIU)**, currently at the beginning of my journey in Data Engineering.
+**Aspiring Data Engineer | Python | SQL | Data Engineering**
 
-I'm interested in data, databases, and learning how data is collected, processed, stored, and transformed into useful information.
+📍 Baku, Azerbaijan
+📧 [muradneciyev9@gmail.com](mailto:muradneciyev9@gmail.com)
+🔗 [GitHub](https://github.com/MuradNajiyev) | [LinkedIn](https://www.linkedin.com/in/murad-nəciyev/)
 
-I'm currently developing my skills in:
+---
 
-* SQL & PostgreSQL
+## 🎯 About Me
+
+I am an aspiring **Data Engineer** currently focused on learning and building practical skills in **Data Engineering, Python, and SQL**.
+
+I am interested in understanding how data is collected, processed, transformed, stored, and prepared for analytics.
+
+My current learning journey focuses on developing a strong foundation in **Python programming, SQL, databases, ETL processes, and data engineering concepts**.
+
+I enjoy working on practical projects and learning new technologies by building things rather than only studying theory.
+
+**My goal:** Become a professional **Data Engineer** and build reliable and efficient data pipelines and data platforms.
+
+---
+
+## 🛠️ Technical Skills
+
+### 🐍 Programming
+
 * Python
-* Data Warehousing
-* Data Modeling
+* Pandas
+* NumPy
+* Jupyter Notebook
+* Basic Object-Oriented Programming
+
+### 🗄️ SQL & Databases
+
+* SQL
+* PostgreSQL
+* Oracle SQL
+* Database Fundamentals
+* Joins
+* Aggregations
+* Subqueries
+* Window Functions
+* Basic Database Design
+
+### 🔄 Data Engineering
+
+Currently learning:
+
 * ETL / ELT
-* Docker
-* Git & GitHub
+* Data Pipelines
+* Data Warehousing
+* Dimensional Modeling
+* Star Schema
+* Data Cleaning
+* Data Transformation
+* Big Data concepts
+* Data Lake & Lakehouse concepts
+
+### 🛠️ Tools
+
+* Git
+* GitHub
 * Linux
+* Docker
+* Jupyter Notebook
 
-I'm learning these technologies step by step and applying my knowledge through practical exercises and small projects. My goal is to build a strong foundation in Data Engineering and continue improving my technical skills through real-world projects.
+---
 
-This GitHub profile is where I share my projects, practice, and progress throughout my learning journey.
+## 🚀 Projects
+
+I use my GitHub repositories to document my learning journey and practice Data Engineering concepts through real projects.
+
+---
+
+## 📚 Currently Learning
+
+I am currently focusing on improving my **Data Engineering** skills.
+
+My current learning path includes:
+
+**Python → SQL → Databases → ETL → Data Warehousing → Data Pipelines → Big Data**
+
+I am gradually exploring technologies used in modern Data Engineering and applying what I learn through practical projects.
+
+---
+
+## 🎯 Goals
+
+* 📌 Improve Python skills
+* 📌 Become stronger in SQL
+* 📌 Learn advanced Data Engineering concepts
+* 📌 Build real-world ETL pipelines
+* 📌 Understand Data Warehouse architecture
+* 📌 Learn Big Data technologies
+* 📌 Build production-oriented data projects
+
+---
+
+## 📫 Contact
+
+Feel free to explore my repositories and follow my learning journey.
+
+📧 **Email:** [muradneciyev9@gmail.com](mailto:muradneciyev9@gmail.com)
+
+🔗 **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
+
+🔗 **LinkedIn:** [Murad Nəcəfov](https://www.linkedin.com/in/murad-nəciyev/)
+
+---
+
+**Currently learning. Building projects. Becoming a Data Engineer. 🚀**
