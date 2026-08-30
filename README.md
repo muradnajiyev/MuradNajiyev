@@ -1,4 +1,4 @@
-# 👋 Murad Nəcəfov
+# 👋 Murad Nəciyev
 
 **Aspiring Data Engineer | Python | SQL | Data Engineering**
 
@@ -106,7 +106,7 @@ Feel free to explore my repositories and follow my learning journey.
 
 🔗 **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
 
-🔗 **LinkedIn:** [Murad Nəcəfov](https://www.linkedin.com/in/murad-nəciyev/)
+🔗 **LinkedIn:** [Murad Nəciyev](https://www.linkedin.com/in/murad-nəciyev/)
 
 ---
 
