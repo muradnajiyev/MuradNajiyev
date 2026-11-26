@@ -89,7 +89,7 @@ Continuously developing my knowledge of modern Data Engineering technologies, wi
 
 ## Contact
 
-- **Email:** muradneciyev9@gmail.com
+- **Email:** neciyevmurad3@gmail.com
 - **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
 - **LinkedIn:** [Murad Najiyev](https://www.linkedin.com/in/murad-najiyev/)
 
