@@ -1,113 +1,98 @@
-# 👋 Murad Nəciyev
+# Murad Najiyev
 
-**Aspiring Data Engineer | Python | SQL | Data Engineering**
+**Aspiring Data Engineer | SQL, PostgreSQL, Apache Spark, Apache Kafka, Docker**
 
-📍 Baku, Azerbaijan
-📧 [neciyevmurad3@gmail.com](mailto:neciyevmurad3@gmail.com)
+📍 Baku, Azerbaijan  
+📧 neciyevmurad3@gmail.com  
 🔗 [GitHub](https://github.com/MuradNajiyev) | [LinkedIn](https://www.linkedin.com/in/murad-nəciyev/)
 
 ---
 
-## 🎯 About Me
+## About Me
 
-I am an aspiring **Data Engineer** currently focused on learning and building practical skills in **Data Engineering, Python, and SQL**.
+I am an aspiring Data Engineer with a strong interest in data processing, database systems, and modern data engineering technologies.
 
-I am interested in understanding how data is collected, processed, transformed, stored, and prepared for analytics.
+My focus is on developing practical skills in SQL, database management, data processing, and distributed data systems. I am particularly interested in building data pipelines, implementing ETL processes, and understanding how large-scale data platforms operate.
 
-My current learning journey focuses on developing a strong foundation in **Python programming, SQL, databases, ETL processes, and data engineering concepts**.
+I enjoy solving technical problems, exploring new technologies, and applying theoretical knowledge through hands-on projects.
 
-I enjoy working on practical projects and learning new technologies by building things rather than only studying theory.
-
-**My goal:** Become a professional **Data Engineer** and build reliable and efficient data pipelines and data platforms.
+My goal is to develop the skills required to design, build, and maintain reliable and scalable data pipelines and infrastructure.
 
 ---
 
-## 🛠️ Technical Skills
+## Technical Skills
 
-### 🐍 Programming
+### SQL & Databases
+- SQL
+- PostgreSQL
+- Oracle SQL
+- Relational Database Design
+- Query Optimization
+- Data Modeling
 
-* Python
-* Pandas
-* NumPy
-* Jupyter Notebook
-* Basic Object-Oriented Programming
+### Data Engineering & Big Data
+- ETL / ELT Processes
+- Data Pipelines
+- Data Warehousing
+- Dimensional Modeling
+- Apache Spark
+- Apache Kafka
+- PySpark
+- Batch Processing
+- Stream Processing
+- CDC (Change Data Capture)
 
-### 🗄️ SQL & Databases
+### Programming
+- Python
+- Pandas
+- NumPy
 
-* SQL
-* PostgreSQL
-* Oracle SQL
-* Database Fundamentals
-* Joins
-* Aggregations
-* Subqueries
-* Window Functions
-* Basic Database Design
+### Tools & Technologies
+- Docker
+- Git & GitHub
+- Linux
+- Jupyter Notebook
 
-### 🔄 Data Engineering
-
-Currently learning:
-
-* ETL / ELT
-* Data Pipelines
-* Data Warehousing
-* Dimensional Modeling
-* Star Schema
-* Data Cleaning
-* Data Transformation
-* Big Data concepts
-* Data Lake & Lakehouse concepts
-
-### 🛠️ Tools
-
-* Git
-* GitHub
-* Linux
-* Docker
-* Jupyter Notebook
+### Workflow Orchestration
+- Apache Airflow
 
 ---
 
-## 🚀 Projects
+## Projects
 
-I use my GitHub repositories to document my learning journey and practice Data Engineering concepts through real projects.
+I work on practical projects to strengthen my understanding of Data Engineering concepts and technologies.
 
----
+My projects focus on:
+- Building ETL data pipelines
+- Database design and SQL development
+- Data processing with Apache Spark
+- Event streaming with Apache Kafka
+- Containerized data engineering environments
+- Data transformation and quality checks
 
-## 📚 Currently Learning
-
-I am currently focusing on improving my **Data Engineering** skills.
-
-My current learning path includes:
-
-**Python → SQL → Databases → ETL → Data Warehousing → Data Pipelines → Big Data**
-
-I am gradually exploring technologies used in modern Data Engineering and applying what I learn through practical projects.
+Explore my repositories to see my practical work and technical progress.
 
 ---
 
-## 🎯 Goals
+## Currently Learning
 
-* 📌 Improve Python skills
-* 📌 Become stronger in SQL
-* 📌 Learn advanced Data Engineering concepts
-* 📌 Build real-world ETL pipelines
-* 📌 Understand Data Warehouse architecture
-* 📌 Learn Big Data technologies
-* 📌 Build production-oriented data projects
+Continuously developing my knowledge of modern Data Engineering technologies, with a focus on:
 
----
-
-## 📫 Contact
-
-Feel free to explore my repositories and follow my learning journey.
-
-📧 **Email:** [muradneciyev9@gmail.com](mailto:muradneciyev9@gmail.com)
-
-🔗 **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
-
-🔗 **LinkedIn:** [Murad Nəciyev](https://www.linkedin.com/in/murad-nəciyev/)
+- Advanced SQL and database optimization
+- Distributed data processing
+- Real-time data streaming
+- Data pipeline orchestration
+- Data Warehouse architecture
+- Scalable data infrastructure
 
 ---
 
-**Currently learning. Building projects. Becoming a Data Engineer. 🚀**
+## Contact
+
+- **Email:** muradneciyev9@gmail.com
+- **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
+- **LinkedIn:** [Murad Nəciyev](https://www.linkedin.com/in/murad-nəciyev/)
+
+---
+
+*Building reliable data pipelines. Exploring distributed systems. Growing as a Data Engineer.*
