@@ -4,7 +4,7 @@
 
 📍 Baku, Azerbaijan  
 📧 neciyevmurad3@gmail.com  
-🔗 [GitHub](https://github.com/MuradNajiyev) | [LinkedIn](https://www.linkedin.com/in/murad-nəciyev/)
+🔗 [GitHub](https://github.com/MuradNajiyev) | [LinkedIn](https://www.linkedin.com/in/murad-najiyev/)
 
 ---
 
@@ -91,7 +91,7 @@ Continuously developing my knowledge of modern Data Engineering technologies, wi
 
 - **Email:** muradneciyev9@gmail.com
 - **GitHub:** [MuradNajiyev](https://github.com/MuradNajiyev)
-- **LinkedIn:** [Murad Nəciyev](https://www.linkedin.com/in/murad-nəciyev/)
+- **LinkedIn:** [Murad Najiyev](https://www.linkedin.com/in/murad-najiyev/)
 
 ---
 
