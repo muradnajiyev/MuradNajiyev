@@ -3,7 +3,7 @@
 **Aspiring Data Engineer | Python | SQL | Data Engineering**
 
 📍 Baku, Azerbaijan
-📧 [muradneciyev9@gmail.com](mailto:muradneciyev9@gmail.com)
+📧 [neciyevmurad3@gmail.com](mailto:neciyevmurad3@gmail.com)
 🔗 [GitHub](https://github.com/MuradNajiyev) | [LinkedIn](https://www.linkedin.com/in/murad-nəciyev/)
 
 ---
